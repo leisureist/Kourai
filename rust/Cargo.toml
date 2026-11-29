@@ -1,6 +1,6 @@
 [package]
 name = "kourai"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 rust-version = "1.70"
 description = "Strict NDJSON line splitter: chunked bytes in, one parsed JSON value per line out; malformed lines are errors with line numbers."
